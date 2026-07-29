@@ -6,7 +6,7 @@ As a GTM woooo-girl, I spend most of my time getting lit with claude. I've built
 
 ## Currently
 
-- Shipping marketing skills as open source: [bg-marketing-skills](https://github.com/bglassae/bg-marketing-skills)
+- Shipping marketing skills as open source: [bg-marketing-skills](https://github.com/bglassae/bg-marketing-skills-2)
 - Maintaining [awesome-ai-financial-advisers](https://github.com/bglassae/awesome-ai-financial-advisers) -- AI software, regulation, and research for UK advice firms
 - Building context architectures for small marketing teams that want to punch above their weight
 
