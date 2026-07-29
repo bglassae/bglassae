@@ -2,7 +2,7 @@
 
 Marketing at [AdvisoryAI](https://advisoryai.com). We build AI tools that help UK financial advisers produce compliant advice faster.
 
-I spend most of my time building systems, not campaigns. Right now that means a structured knowledge base and ~80 Claude Code skills that handle everything from call transcript analysis to content production. The system compounds: each new call, competitor mention, or customer quote makes the next piece of work better.
+As a GTM woooo-girl, I spend most of my time getting lit with claude. I've built a self-updating second brain and around ~80 skills that handle tasks from positioning analysis to linkedin ads. It's Einstein's 8th wonder of the world applied to GTM: each new call, competitor mention, or customer quote makes the next piece of work better.
 
 ## Currently
 
